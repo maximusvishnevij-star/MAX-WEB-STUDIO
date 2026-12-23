@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAX WEB STUDIO — сайты для бизнеса</title>
+<style>
+:root{--bg:#090d1b;--panel:#121a30;--text:#f5f7ff;--muted:#aeb8d2;--accent:#8b5cf6;--accent2:#22d3ee}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:radial-gradient(circle at 80% 0%,#25205a 0,transparent 34%),var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;background:#090d1beF;backdrop-filter:blur(12px);border-bottom:1px solid #27304a;z-index:5}
+nav{max-width:1100px;margin:auto;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-weight:900;letter-spacing:1px}.logo span{color:var(--accent2)}
+nav .links{display:flex;gap:22px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+nav a:hover{color:white}
+main{max-width:1100px;margin:auto;padding:0 22px}
+.hero{padding:105px 0 85px;max-width:780px}
+.tag{display:inline-block;padding:7px 13px;border:1px solid #51418a;border-radius:30px;color:#c4b5fd;background:#211b43;font-size:13px}
+h1{font-size:clamp(42px,7vw,72px);line-height:1.05;margin:22px 0}
+h1 span{background:linear-gradient(90deg,#a78bfa,#22d3ee);background-clip:text;color:transparent}
+p{color:var(--muted)}
+.btn{display:inline-block;margin-top:18px;padding:13px 20px;border-radius:12px;background:linear-gradient(90deg,var(--accent),#6366f1);font-weight:bold}
+section{padding:55px 0}
+h2{font-size:32px;margin:0 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:25px}
+.card{background:linear-gradient(145deg,#17213b,#10172a);border:1px solid #293653;border-radius:18px;padding:23px}
+.card h3{margin:0 0 8px}.card p{margin:0}
+.project{padding:0;overflow:hidden;display:flex;flex-direction:column;min-height:100%}
+.project-body{padding:21px;display:flex;flex-direction:column;flex:1}
+.project-body .btn{margin-top:18px;align-self:flex-start}
+.project-cover{height:185px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.project-cover img{width:100%;height:100%;object-fit:cover;display:block}
+.cover-label{position:absolute;left:16px;bottom:14px;background:#090d1bdc;border:1px solid #ffffff35;padding:7px 12px;border-radius:9px;font-size:13px;font-weight:bold;letter-spacing:1px}
+.marvel-cover{background:radial-gradient(circle at 70% 25%,#ffcc43 0 4%,transparent 5%),linear-gradient(135deg,#121b42,#1b2c66 48%,#8c1528)}
+.marvel-cover:before,.marvel-cover:after{content:"";position:absolute;width:180px;height:260px;border:10px solid #ffffff25;border-radius:48% 48% 20% 20%;transform:rotate(28deg)}
+.marvel-cover:before{left:18%;top:25px}.marvel-cover:after{right:14%;top:-70px;transform:rotate(-25deg)}
+.marvel-word{position:relative;z-index:1;font-size:clamp(32px,5vw,48px);font-weight:1000;color:white;text-shadow:3px 4px 0 #a71930;letter-spacing:2px}
+.number{font-size:28px;font-weight:900;color:var(--accent2)}
+.steps .card{position:relative}
+footer{border-top:1px solid #27304a;margin-top:45px;padding:28px 22px;text-align:center;color:var(--muted)}
+.small{font-size:13px}
+@media(max-width:650px){nav{align-items:flex-start;flex-direction:column}.links{gap:12px!important}.hero{padding:70px 0 55px}}
+</style>
+</head>
+<body>
+<header><nav>
+<a class="logo" href="#home">MAX <span>WEB</span> STUDIO</a>
+<div class="links"><a href="#home">Главная</a><a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#process">Как работаю</a><a href="#contact">Связь</a></div>
+</nav></header>
+<main>
+<section class="hero" id="home">
+<div class="tag">Создание современных сайтов</div>
+<h1>Сайты для кафе,<br><span>которые хочется открыть</span></h1>
+<p>Помогаю представить ваш бизнес в интернете: аккуратный дизайн, удобная структура и понятная навигация.</p>
+<a class="btn" href="#projects">Посмотреть мои проекты →</a>
+</section>
+<section id="services">
+<h2>Что я создаю</h2><p>Примеры возможностей, которые можно добавить на сайт.</p>
+<div class="grid">
+<div class="card"><h3>☕ Сайты для кафе</h3><p>Информация о заведении, фотографии, контакты и меню.</p></div>
+<div class="card"><h3>📋 Онлайн-меню</h3><p>Категории блюд, описания и цены в удобном формате.</p></div>
+<div class="card"><h3>🛒 Корзина заказа</h3><p>Добавление товаров в корзину и подсчёт общей суммы.</p></div>
+</div>
+</section>
+<section id="projects">
+<h2>Мои проекты</h2><p>Некоторые сайты, которые я уже создал.</p>
+<div class="grid">
+<article class="card project">
+<div class="project-cover"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=85" alt="Кофе и чашка в кафе"><span class="cover-label">ROYAL CAFE</span></div>
+<div class="project-body"><div class="number">01</div><h3>ROYAL CAFE</h3><p>Сайт кафе с меню по категориям и корзиной заказа.</p><a class="btn" href="https://maximusvishnevij-star.github.io/ROYAL-CAFE/" target="_blank" rel="noopener">Открыть сайт →</a></div>
+</article>
+<article class="card project">
+<div class="project-cover marvel-cover"><div class="marvel-word">MARVEL</div><span class="cover-label">SUPERHERO GALLERY</span></div>
+<div class="project-body"><div class="number">02</div><h3>Marvel Gallery</h3><p>Галерея супергероев Marvel.</p><a class="btn" href="https://maximusvishnevij-star.github.io/Marvel-Superhero-Gallery/" target="_blank" rel="noopener">Открыть сайт →</a></div>
+</article>
+<div class="card project">
+<div class="project-cover" style="background:linear-gradient(135deg,#142b46,#593b8c);font-size:58px">＋</div>
+<div class="project-body"><div class="number">03</div><h3>Новый проект</h3><p>Скоро здесь появится ещё один сайт.</p></div>
+</div>
+</div>
+</section>
+<section id="process">
+<h2>Как проходит работа</h2>
+<div class="grid">
+<div class="card"><div class="number">01</div><h3>Обсуждаем идею</h3><p>Определяем, для чего нужен сайт и что на нём должно быть.</p></div>
+<div class="card"><div class="number">02</div><h3>Создаю сайт</h3><p>Подбираю оформление и собираю страницы.</p></div>
+<div class="card"><div class="number">03</div><h3>Проверяем</h3><p>Проверяем, как сайт выглядит и работает на разных экранах.</p></div>
+</div>
+</section>
+<section id="contact">
+<h2>Связь</h2>
+<div class="card"><h3>Есть идея для сайта?</h3><p>Свяжитесь со мной через взрослого представителя.</p><p class="small">Контактные данные можно добавить сюда позже. Не публикуйте домашний адрес, личный номер телефона или другие личные данные без разрешения родителей.</p></div>
+</section>
+</main>
+<footer>© 2026 MAX WEB STUDIO · Все права защищены</footer>
+</body>
+</html>
